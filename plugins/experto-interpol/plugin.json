@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "experto-interpol",
+  "version": "2.1.1",
+  "description": "Guía independiente en español sobre cooperación policial, notificaciones y solicitudes ante la CCF.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Experto en INTERPOL · Guía independiente",
+        "shortDescription": "Notificaciones, datos y solicitudes ante la CCF"
+      }
+    }
+  },
+  "homepage": "https://github.com/xPerk/experto-interpol"
+}
